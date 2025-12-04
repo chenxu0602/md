@@ -1,0 +1,24 @@
+[project]
+name = "md"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "chenxu", email = "chen.xu.wq@gmail.com" }
+]
+requires-python = ">=3.13"
+dependencies = [
+    "docling-core[chunking-openai]>=2.54.0",
+    "docling[vlm]>=2.64.0",
+    "loguru>=0.7.3",
+    "pymupdf>=1.26.6",
+    "python-dotenv>=1.2.1",
+]
+
+[project.scripts]
+bulk = "scripts.crypto:main"
+
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
