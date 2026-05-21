@@ -1,12 +1,23 @@
-# Python-generated files
 __pycache__/
-*.py[oc]
-build/
-dist/
-wheels/
-*.egg-info
-
-# Virtual environments
-.venv
-
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.venv/
 .env
+PDFs/
+MDs/
+data/
+sources/*
+!sources/.gitkeep
+markdown/*
+!markdown/.gitkeep
+*.sqlite
+*.sqlite-shm
+*.sqlite-wal
+
+markdown/
+sources/
+
+AGENTS.md
+
