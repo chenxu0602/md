@@ -5,7 +5,7 @@ from report_ingest.models import ConvertedDocument, SourceFile
 from .html import convert_html
 from .json_yaml import convert_json, convert_yaml
 from .markdown import convert_markdown, convert_text
-from .pdf import convert_pdf
+from .docling_pdf import convert_pdf
 
 
 def convert_source(source: SourceFile) -> ConvertedDocument:

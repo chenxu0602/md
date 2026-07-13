@@ -13,6 +13,7 @@ dependencies = [
     "docling[vlm]>=2.64.0",
     "loguru>=0.7.3",
     "mcp>=1.9.0",
+    "onnxruntime>=1.26.0",
     "pymupdf>=1.26.6",
     "python-dotenv>=1.2.1",
     "pyyaml>=6.0.2",
